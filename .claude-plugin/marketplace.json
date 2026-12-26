@@ -1,7 +1,7 @@
 {
   "name": "launch-ready",
   "description": "A skill that checks a website is ready to launch, then fixes what you approve",
-  "owner": { "name": "Ansh-Vortex", "url": "https://github.com/Ansh-Vortex" },
+  "owner": { "name": "Ansh-Vortex", "url": "https://github.com/xevrane" },
   "plugins": [
     {
       "name": "launch-ready",

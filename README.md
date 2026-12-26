@@ -8,7 +8,7 @@ fixes what you approve, and tells you plainly whether it is safe to go live.
 
 <br>
 
-[![Validate](https://github.com/Ansh-Vortex/launch-ready/actions/workflows/validate.yml/badge.svg)](https://github.com/Ansh-Vortex/launch-ready/actions/workflows/validate.yml)
+[![Validate](https://github.com/xevrane/LaunchReadySkill/actions/workflows/validate.yml/badge.svg)](https://github.com/xevrane/LaunchReadySkill/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-1.5.0-2ea44f.svg)](CHANGELOG.md)
 [![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-555.svg)](https://agentskills.io/specification)
@@ -85,7 +85,7 @@ Vercel's [`skills`](https://github.com/vercel-labs/skills) installer. Needs Node
 later.
 
 ```bash
-npx skills add Ansh-Vortex/launch-ready
+npx skills add xevrane/LaunchReadySkill
 ```
 
 It asks which agents to install to. Add `-g` to make it available in every project instead of
@@ -98,7 +98,7 @@ only the current one.
 
 ```bash
 # install for specific agents, in every project, without prompts
-npx skills add Ansh-Vortex/launch-ready -g -a claude-code codex antigravity -y
+npx skills add xevrane/LaunchReadySkill -g -a claude-code codex antigravity -y
 
 # update or remove later
 npx skills update launch-ready
@@ -113,7 +113,7 @@ The best fit if you only use Claude Code: it installs as a plugin, available in 
 and `claude plugin update` keeps it current.
 
 ```bash
-claude plugin install launch-ready --marketplace Ansh-Vortex/launch-ready
+claude plugin install launch-ready --marketplace xevrane/LaunchReadySkill
 ```
 
 <details>
@@ -124,7 +124,7 @@ claude plugin install launch-ready --marketplace Ansh-Vortex/launch-ready
 On an older Claude Code without `--marketplace`:
 
 ```bash
-claude plugin marketplace add Ansh-Vortex/launch-ready
+claude plugin marketplace add xevrane/LaunchReadySkill
 claude plugin install launch-ready@launch-ready
 ```
 
@@ -146,7 +146,7 @@ Use either the plugin or `npx skills` for Claude Code, not both, or the skill sh
 Ask Codex to install it from this repository:
 
 ```
-$skill-installer install https://github.com/Ansh-Vortex/launch-ready/tree/main/skills/launch-ready
+$skill-installer install https://github.com/xevrane/LaunchReadySkill/tree/main/skills/launch-ready
 ```
 
 <details>
@@ -155,7 +155,7 @@ $skill-installer install https://github.com/Ansh-Vortex/launch-ready/tree/main/s
 <br>
 
 ```bash
-git clone https://github.com/Ansh-Vortex/launch-ready
+git clone https://github.com/xevrane/LaunchReadySkill launch-ready
 mkdir -p ~/.agents/skills && cp -r launch-ready/skills/launch-ready ~/.agents/skills/
 ```
 
@@ -166,7 +166,7 @@ For a single project, copy it into `.agents/skills/` inside that project instead
 #### Google Antigravity
 
 ```bash
-git clone https://github.com/Ansh-Vortex/launch-ready
+git clone https://github.com/xevrane/LaunchReadySkill launch-ready
 mkdir -p ~/.gemini/config/skills && cp -r launch-ready/skills/launch-ready ~/.gemini/config/skills/
 ```
 
@@ -178,7 +178,7 @@ For a single project, copy it into `.agents/skills/` inside that project instead
 <br>
 
 ```powershell
-git clone https://github.com/Ansh-Vortex/launch-ready
+git clone https://github.com/xevrane/LaunchReadySkill launch-ready
 Copy-Item -Recurse launch-ready\skills\launch-ready "$env:USERPROFILE\.agents\skills\launch-ready"
 ```
 

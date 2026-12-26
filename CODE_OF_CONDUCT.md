@@ -9,5 +9,5 @@ are not accepted in issues, pull requests or any other project space.
 ## Reporting
 
 If someone's behavior is a problem, contact the maintainer,
-[@Ansh-Vortex](https://github.com/Ansh-Vortex), through GitHub. Reports are kept private.
+[@xevrane](https://github.com/xevrane), through GitHub. Reports are kept private.
 The maintainer may edit or remove comments, and block people who break this code of conduct.
